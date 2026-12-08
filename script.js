@@ -1,1 +1,1 @@
-
+console.log("New file for script");
