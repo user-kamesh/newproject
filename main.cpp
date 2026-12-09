@@ -67,7 +67,7 @@ void runMenu(const string &typeName) {
         case 9:
             break;
         default:
-            cout << "Invalid choice.\n";
+            cout << "Invalid choice.";
         }
     } while (choice != 9);
 }
