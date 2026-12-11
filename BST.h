@@ -1,6 +1,6 @@
  // BST.h - Binary Search Tree implemented using class templates
 #ifndef BST_H
-#define BST_H //header file
+#define BST_H 
 
 #include <iostream>
 using namespace std;
